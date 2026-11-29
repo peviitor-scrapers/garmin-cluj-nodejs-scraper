@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-29 |
 
 ## Current Job Listings (20)
 
-_Generated: 2026-11-28T14:43:16.510Z_
+_Generated: 2026-11-29T14:43:49.768Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
