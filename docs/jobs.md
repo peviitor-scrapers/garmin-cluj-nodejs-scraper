@@ -7,14 +7,14 @@
 | CIF | 18850101 |
 | Brand | Garmin |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.3,4,5,6 |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-11-29 |
+| Last Scraped | 2026-11-30 |
 
 ## Current Job Listings (20)
 
-_Generated: 2026-11-29T14:43:49.768Z_
+_Generated: 2026-11-30T17:43:24.027Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
