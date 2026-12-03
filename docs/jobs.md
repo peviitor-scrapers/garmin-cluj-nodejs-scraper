@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.3,4,5,6 |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
-## Current Job Listings (20)
+## Current Job Listings (19)
 
-_Generated: 2026-12-02T00:40:47.813Z_
+_Generated: 2026-12-03T05:53:08.115Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
@@ -93,6 +93,13 @@ _Generated: 2026-12-02T00:40:47.813Z_
 - **Location:** Cluj-Napoca
 - **Status:** scraped
 
+### Senior .NET Software Engineer | Backend focus | inReach
+
+- **URL:** [https://apply.workable.com/j/B6939DB592](https://apply.workable.com/j/B6939DB592)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
 ### Senior Full Stack Software Engineer (TypeScript & Java) | Core Team
 
 - **URL:** [https://apply.workable.com/j/21AAAE02D5](https://apply.workable.com/j/21AAAE02D5)
@@ -107,23 +114,9 @@ _Generated: 2026-12-02T00:40:47.813Z_
 - **Location:** Cluj-Napoca
 - **Status:** scraped
 
-### Senior iOS Software Engineer | Garmin Connect Team
-
-- **URL:** [https://apply.workable.com/j/EDF1DCACB2](https://apply.workable.com/j/EDF1DCACB2)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
 ### Site Reliability Engineer | DevSecOps Team
 
 - **URL:** [https://apply.workable.com/j/1252453CFA](https://apply.workable.com/j/1252453CFA)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Software Quality Engineer | ERP Team
-
-- **URL:** [https://apply.workable.com/j/4274AA315B](https://apply.workable.com/j/4274AA315B)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
