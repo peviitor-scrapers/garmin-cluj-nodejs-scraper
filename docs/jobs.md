@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.3,4,5,6 |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (19)
+## Current Job Listings (20)
 
-_Generated: 2026-12-03T05:53:08.115Z_
+_Generated: 2026-12-04T06:33:38.544Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
@@ -96,6 +96,13 @@ _Generated: 2026-12-03T05:53:08.115Z_
 ### Senior .NET Software Engineer | Backend focus | inReach
 
 - **URL:** [https://apply.workable.com/j/B6939DB592](https://apply.workable.com/j/B6939DB592)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Senior Android Software Engineer | Garmin Connect Team
+
+- **URL:** [https://apply.workable.com/j/3BC0A4B7BD](https://apply.workable.com/j/3BC0A4B7BD)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
