@@ -14,7 +14,7 @@
 
 ## Current Job Listings (21)
 
-_Generated: 2026-12-16T01:43:10.905Z_
+_Generated: 2026-12-16T16:28:11.017Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
