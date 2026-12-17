@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.3,4,5,6 |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (21)
+## Current Job Listings (19)
 
-_Generated: 2026-12-16T16:28:11.017Z_
+_Generated: 2026-12-17T12:03:19.020Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
@@ -103,20 +103,6 @@ _Generated: 2026-12-16T16:28:11.017Z_
 ### Senior Android Software Engineer | Garmin Connect Team
 
 - **URL:** [https://apply.workable.com/j/3BC0A4B7BD](https://apply.workable.com/j/3BC0A4B7BD)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Senior Full Stack Software Engineer (TypeScript & Java) | Core Team
-
-- **URL:** [https://apply.workable.com/j/21AAAE02D5](https://apply.workable.com/j/21AAAE02D5)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Senior Full-Stack (React & .NET) Software Engineer
-
-- **URL:** [https://apply.workable.com/j/24A4540298](https://apply.workable.com/j/24A4540298)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
