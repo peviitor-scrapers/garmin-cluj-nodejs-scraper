@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.3,4,5,6 |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (19)
+## Current Job Listings (17)
 
-_Generated: 2026-12-21T13:46:04.628Z_
+_Generated: 2026-12-22T13:09:36.544Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
@@ -33,13 +33,6 @@ _Generated: 2026-12-21T13:46:04.628Z_
 ### Data Scientist
 
 - **URL:** [https://apply.workable.com/j/06BAF3AE3A](https://apply.workable.com/j/06BAF3AE3A)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Embedded C Software Engineer | Aviation
-
-- **URL:** [https://apply.workable.com/j/93AABAA821](https://apply.workable.com/j/93AABAA821)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
@@ -131,13 +124,6 @@ _Generated: 2026-12-21T13:46:04.628Z_
 ### Staff Systems Engineer | Automotive
 
 - **URL:** [https://apply.workable.com/j/10915F8F3B](https://apply.workable.com/j/10915F8F3B)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Team Lead Software Engineering (TypeScript & Java) | Core Team
-
-- **URL:** [https://apply.workable.com/j/E0FDC3F770](https://apply.workable.com/j/E0FDC3F770)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
