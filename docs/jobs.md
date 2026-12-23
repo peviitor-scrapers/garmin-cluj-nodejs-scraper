@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.3,4,5,6 |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (17)
+## Current Job Listings (18)
 
-_Generated: 2026-12-22T13:09:36.544Z_
+_Generated: 2026-12-23T12:51:52.373Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
@@ -72,13 +72,6 @@ _Generated: 2026-12-22T13:09:36.544Z_
 - **Location:** Cluj-Napoca
 - **Status:** scraped
 
-### Product Design Team Leader
-
-- **URL:** [https://apply.workable.com/j/A20D5944B6](https://apply.workable.com/j/A20D5944B6)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
 ### Product Designer | 3 roles
 
 - **URL:** [https://apply.workable.com/j/307294B606](https://apply.workable.com/j/307294B606)
@@ -124,6 +117,20 @@ _Generated: 2026-12-22T13:09:36.544Z_
 ### Staff Systems Engineer | Automotive
 
 - **URL:** [https://apply.workable.com/j/10915F8F3B](https://apply.workable.com/j/10915F8F3B)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Team Leader Product Design
+
+- **URL:** [https://apply.workable.com/j/A20D5944B6](https://apply.workable.com/j/A20D5944B6)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Team Leader Quality Automation
+
+- **URL:** [https://apply.workable.com/j/56E6D7134B](https://apply.workable.com/j/56E6D7134B)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
