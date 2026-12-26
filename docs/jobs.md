@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. ALEXANDRU VAIDA VOEVOD, NR.51, ET.3,4,5,6 |
 | Website | [https://www.garmin.com/ro-RO](https://www.garmin.com/ro-RO) |
 | Careers | [https://apply.workable.com/garmin-cluj/](https://apply.workable.com/garmin-cluj/) |
-| Last Scraped | 2026-12-25 |
+| Last Scraped | 2026-12-26 |
 
 ## Current Job Listings (18)
 
-_Generated: 2026-12-25T12:48:22.400Z_
+_Generated: 2026-12-26T12:05:24.987Z_
 
 ### Android Software Engineer | Garmin Connect Team
 
